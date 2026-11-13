@@ -1,0 +1,28 @@
+Below are few Linux system directories and their importance :
+
+1. / ---> This is the parent/root directory and everything is present inside this directory.
+2. /etc ---> All configuration files are present in this directory. Ex: - /etc/passwd ; /etc/group ; /etc/shadow etc..
+3. /usr ---> /usr folder is the main software toolbox of any linux computer.usr stands for User System Resources.
+             It has multiple sub-folders that contain commands/programs/executables that are used by all types of users for different             purposes :
+                  i) /usr/bin ----> (The Apps/commands)This directory contains binary executables of all linux commands that users                                       run for various actions
+                  ii) /usr/sbin ----> (Admin Tools) This directory contains system binaries of all commands in executable form.The so                                      mmands used by system administrators for system maintenance.
+                  iii) /usr/lib ----> (The Helper files).Programs need extra files to run properly , those helper files live here.
+                  iv) /usr/share ----> (The Extras) This holds icons,wallpapers,sounds and help manuals that apps share with each 
+                                       other.
+                  v) /usr/local ----> (Your custom apps) If you manually download and install a programyourself outside the official
+                                      app store ,it usually goes here so system updates do not erase it.
+                  vi) /usr/src ----> (Source Code) Holds raw source codes for parts of yopur system,most commonly the Linux kernel                                        headers needed to build hardware drives.
+                  vii) /usr/lib64 ----> holds 64 bit helper files called shared libraries that your 64-bit apps need to run.
+4. /home ---> This is the home directory of the logged in user.
+5. /root ---> This is the home directory of the root user.Or the Root's home directory.
+6. /boot ---> This folder contains all system bootable files. Or files required during system boot.
+7. /dev ---> (Device files) These are special empty placeholder files created automatically by the system when hardware is plugged in             When an app wants to read from a hard drive or play songs through a speaker,it reads or writes to a file in /dev.
+8. /mnt ---> (Manual mounts) System administrators use /mnt when temporarily connecting a drive/partition or network using the mount              command.For Ex- you may mount an extra hard drive to /mnt/backup while fixing a system.
+9. /media --->(Automatic Mounts) When you plug in a USB flash drive,SD card or external hard drive on a desktop , Linux automatically
+              creates a folder inside /media/yourusername so you can immediately open it in your file manager. 
+10. /proc --->The proc folder is a virtual window into your computer's live brain (The Linux kernel),it does not hold real files on                your hard drive,instead it exists only in your computer's memory (RAM) and shows real time data about running programs
+              and hardware. Tools like top,htop and free reads the virtual files inside /proc and displays them on your screen. 
+11. /var ---> All system and application log files are stored in /var folder.
+12. /opt ---> (Optional) it is where self contained tghird party software packages live.
+13. /tmp ---> (Temporary scratchpad) It is a shared scratchpad where programs and users store short lived files while working.
+
