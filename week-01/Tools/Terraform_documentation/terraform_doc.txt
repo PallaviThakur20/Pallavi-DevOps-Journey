@@ -1,0 +1,52 @@
+# Terraform : is an IaC (Infrastructure as Code) tool that allows us to automate creation of Infrastructure/resources by writing code on it.
+# Why Terraform? ---> Because Terraform allows you to do automation and with automation we can :
+                      i)Improve the deployment speed
+                      ii)have cost effectiveness
+                      iii)do more automation
+                      iv)reduce the human error
+                       v)save resource wastage
+                      vi)achieve consistency for our infrastructure.
+
+# Terraform and Ansible both are are IaC tools however both are used for separate tasks:
+             Terraform tool is used to automate creation of Infrastructure whereas Ansible is used to manage configuration on this 
+infrastructure that is created by Terraform.
+             So Terraform is an IaC tool that helps in automated provisioning of Infrastructure and Ansible is and IaC tool for configuration Management on this Infrastructure.
+
+# Difference between Terraform and Ansible :
+             Terraform is an IaC tool used to provision public and private cloud resources.
+             Ansible is an IaC tool used for configuration management of those private and public cloud resources provisioned by 
+             Terraform or manually.
+
+# Difference between Terraform and CloudFormation:
+             Terraform is an IaC tool independent of any specific cloud that automates the creation of Infrastructure/resources on 
+             any cloud
+             CloudFormation is like the Terraform of AWS.So AWS has its own IaC tool called CloudFormation that creates and manages 
+             resources with templates.
+
+So both CloudFormation and Terraform does the same work.CloudFormation is AWS specific whereas Terraform can be used to create Infrastructure on any platform/cloud.
+
+# How do we automate creation of Infrastructure using terraform.
+--- Install Terraform on the server.
+--- Ensure to check 'terraform --version' to check that it has been installed properly.
+--- Create a file with 'any_name.tf' extension that will be out terraform file that we will need to run to create an Infrastructure.
+--- Ensure to initialise terraform in the directory using 'terraform init'
+--- Now edit the .tf file in the format:
+    
+<block> <parameters> {
+       arguments...
+}
+
+Ex : lets automate creation of a file for now :
+we will create a NewFileCreate.tf file with below contents:
+
+local_file First_file {
+     fileName = "FirstFileAutomated.txt"
+     Content = "Writing some lines into this file that gets created automatically \nThis is the second line \nAnd so on..." 
+}
+
+--- save this file 
+--- Now check the validity of this .tf file created using : 'terraform validate'
+--- Next run 'terraform plan' to check the output in the dryrun format for the infrastructure that will get created 
+--- Next run 'terrafom apply' to run the .tf file and give input as yes while the run and once the run completes 
+--- Check for the new file that we are expecting to be created.
+--- Thus we have automated the creation of our first file using terraform!!!!.

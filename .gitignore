@@ -1,0 +1,18 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+crash.log
+*.tfplan
+
+# Terraform variables (may contain secrets)
+*.tfvars
+*.tfvars.json
+
+# Linux
+*.swp
+*~
+
+# Logs
+*.log

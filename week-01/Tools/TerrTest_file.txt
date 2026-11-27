@@ -1,0 +1,2 @@
+Hi this is a new file that needs to be created by terraform 
+I am writing few lines in this file
